@@ -1,0 +1,6 @@
+streamlit
+vosk
+pyaudio
+openai
+pywin32
+subprocess32
